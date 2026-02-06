@@ -1,0 +1,7 @@
+{
+  "name": "AiSpotOn.pro Research Terminal",
+  "description": "Professional-grade AI security analysis and quantitative research platform. Powered by Gemini, AiSpotOn.pro delivers institutional-grade insights for modern markets.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
